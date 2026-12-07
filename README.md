@@ -6,7 +6,7 @@
 
 ## 🛠️ 技术栈 (Tech Stack)
 - **大模型开发框架**: LangChain, LangGraph
-- **本地大模型推理**: Ollama (Qwen:7b, nomic-embed-text)
+- **本地大模型推理**: Ollama (Qwen2.5:7b, nomic-embed-text)
 - **向量数据库**: Chroma
 - **数据处理**: Pandas
 - **核心机制**: RAG (检索增强生成), Function Calling, Checkpointer (断点续跑)
@@ -20,6 +20,6 @@
 
 ## 🚀 快速启动 (Quick Start)
 1. 安装依赖：`pip install langchain langgraph langchain-community chromadb pandas`
-2. 启动本地模型：`ollama run qwen:7b` 
+2. 启动本地模型：`ollama run qwen2.5:7b` 
 3. 生成模拟数据：`python generate_data.py`
 4. 运行 Agent：`python main.py`
