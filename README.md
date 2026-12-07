@@ -42,16 +42,17 @@
 > 前提：已安装 Ollama，本项目使用模拟日志数据，仅用于演示学习。
 
 
-**1.安装依赖**
+**演示**
+**1.安装依赖
 ```bash
 pip install -r requirements.txt
-**2. 启动本地大模型（需安装ollama）**
+**2. 启动本地大模型（需安装ollama）
 ```bash
 ollama pull qwen2.5:7b
 ollama pull nomic-embed-text
-**3. 生成模拟 IoT 日志数据**
+**3. 生成模拟 IoT 日志数据
 ```bash
 python generate_data.py
-**4. 运行 Agent 测试**
+**4. 运行 Agent 测试
 ```bash
 python main.py
